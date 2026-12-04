@@ -30,6 +30,4 @@ Scikit-learn,
 
 The objective of this project is to apply fundamental data science and machine learning techniques to create a predictive model for apartment rental prices while providing a practical learning experience for beginners.
 
-# Access to Project
-git clone https://github.com/alexisander781/python_MachineLearning.git
-cd python_MachineLearning
+
