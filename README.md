@@ -1,20 +1,31 @@
 # Machine Learning Project
-Hello everyone, and Welcome to my very first Python Project!
-The project I am presenting is a machine learning project where I will be going through the process of building a machine learning model to predict apartment prices using the available data.
+
+Welcome to my first Python machine learning project! In this project, I walk through the complete process of building a machine learning model to predict apartment rental prices using real-world housing data.
 
 # Overview
-This project was created to be a beginner-friendly data science project with a multi-step guide through the machine learning project. The following process will contain:
--- Data Importation
--- Data Exploration
--- Data Preprocessing
--- Column Transformation
--- Model Selection and Evaluation
 
-# Data Information
-This project uses a portion of the dataset of advertised apartment rentals in the USA, and the original dataset can be found on UC Irvine's Machine Learning Repository.
+This beginner-friendly data science project provides a step-by-step guide to developing a machine learning model from start to finish. The project covers:
 
-# Functions Demonstrated
--- Numpy
--- Pandas
--- Matplotlib
--- Scikit-learn
+Data Importation, 
+Data Exploration, 
+Data Preprocessing, 
+Column Transformation,
+Model Selection,
+Model Training,
+Model Evaluation,
+Dataset Information
+
+This project uses a subset of a dataset containing advertised apartment rentals across the United States. The original dataset is available through the UC Irvine Machine Learning Repository.
+
+# Technologies and Libraries Used
+
+The project demonstrates the use of:
+
+NumPy,
+Pandas,
+Matplotlib,
+Scikit-learn,
+
+# Project Goal
+
+The objective of this project is to apply fundamental data science and machine learning techniques to create a predictive model for apartment rental prices while providing a practical learning experience for beginners.
